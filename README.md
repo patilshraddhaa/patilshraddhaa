@@ -2,9 +2,11 @@
 
 ## Hi, I'm Shraddha Patil
 
-I'm a **product designer who builds**. I design AI products and prototype in code, exploring how people and AI can work together.
+I design and build things.
 
-Trained in architecture. Now studying **MS Information Studies at UT Austin**. Currently building **Periphery**, a tool for testing product ideas with AI.
+Mostly AI products, interactive experiences, and ideas I want to try. I work across design and code, figuring things out by making them.
+
+Currently building [**Periphery**](https://periphery.io/).
 
 [Portfolio](https://www.shraddhapatil.me/) · [LinkedIn](https://www.linkedin.com/in/shraddhapatil21/) · [Writing](https://medium.com/@patilshraddhaa21) · [Email](mailto:shraddhapatil@utexas.edu)
 
