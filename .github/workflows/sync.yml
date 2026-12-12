@@ -1,0 +1,49 @@
+name: Sync profile
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/sync.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out profile source
+        uses: actions/checkout@v4
+        with:
+          repository: patilshraddhaa/github-profile
+          path: .profile-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh metrics
+        run: python .profile-source/scripts/refresh_metrics.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Copy profile files
+        run: |
+          cp .profile-source/README.md README.md
+          mkdir -p assets
+          cp .profile-source/assets/starry-night.png assets/starry-night.png
+      - name: Publish changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/starry-night.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync profile and GitHub metrics"
+            git push
+          fi

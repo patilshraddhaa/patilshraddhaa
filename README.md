@@ -1,33 +1,24 @@
-<a href="https://shraddhapatil.me"><img src="assets/hero.svg" width="100%" alt="Shraddha Patil, product designer who ships code. A strip of every GitHub contribution since January 2025."></a>
+<img src="assets/starry-night.png" width="100%" alt="A Van Gogh inspired pixel night sky, with blue swirls, golden stars and a quiet village.">
 
-### Hi, I'm Shraddha
+## Hi, I'm Shraddha Patil
 
-I'm a product designer working where design, technology and human behavior meet. I design in Figma, then build the real thing in code, because a design isn't done until it runs.
+I'm a **product designer who builds**. I design AI products and prototype in code, exploring how people and AI can work together.
 
-- `now` &nbsp; building **Periphery**, a tool for testing product ideas with AI before they ship
-- `learning` &nbsp; MSIS student, building with LLMs and exploring human–AI interaction
-- `ask me about` &nbsp; AI-native design, conversational UX, design systems, prototyping in code
-- `writing` &nbsp; how designers work now that AI is in the room
+Trained in architecture. Now studying **MS Information Studies at UT Austin**. Currently building **Periphery**, a tool for testing product ideas with AI.
 
-### Projects
+[Portfolio](https://www.shraddhapatil.me/) · [LinkedIn](https://www.linkedin.com/in/shraddhapatil21/) · [Writing](https://medium.com/@patilshraddhaa21) · [Email](mailto:shraddhapatil@utexas.edu)
 
-<a href="https://shraddhapatil.me"><img src="assets/periphery.svg" width="100%" alt="Periphery: test product ideas with AI before they ship. Commits per day as a dithered chart."></a>
+### By the numbers
 
-<a href="https://glasshouse-liard.vercel.app"><img src="assets/glasshouse.svg" width="49.5%" alt="Glasshouse: a pixel-art social village, its live site shown as 1-bit dots."></a>
-<a href="https://github.com/patilshraddhaa/HumanFirst"><img src="assets/humanfirst.svg" width="49.5%" alt="HumanFirst: publishing that keeps AI's role visible. Language breakdown."></a>
+<!-- metrics:start -->
+| Contributions | Commits | Pull requests |
+| :---: | :---: | :---: |
+| **321** | **29** | **0** |
 
-### Tools
+<sub>2026 · Updated Dec 12, 2026 UTC · Counts reported by GitHub; private work may be excluded.</sub>
+<!-- metrics:end -->
 
-<img src="assets/tools.svg" width="100%" alt="Design: Figma, Framer, Adobe Creative Cloud, AutoCAD, SketchUp. Build: TypeScript, React, Next.js, Tailwind, Python. AI: Claude Code, Codex. Ship: GitHub Actions, Vercel, Docker, Playwright.">
+---
 
-
-### Connect
-
-<a href="https://shraddhapatil.me"><img src="assets/btn-portfolio.svg" height="36" alt="shraddhapatil.me"></a>
-<a href="https://www.linkedin.com/in/shraddhapatil21/"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
-<a href="https://x.com/patilshraddhaaa"><img src="assets/btn-x.svg" height="36" alt="X"></a>
-<a href="https://medium.com/@patilshraddhaa21"><img src="assets/btn-medium.svg" height="36" alt="Medium"></a>
-<a href="mailto:shraddhapatil@utexas.edu"><img src="assets/btn-email.svg" height="36" alt="Email"></a>
-
-<br>
-
+**Projects & activity ↓**  
+Explore my pinned projects and what I've been building below.
