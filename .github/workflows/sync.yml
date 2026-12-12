@@ -26,13 +26,6 @@ jobs:
           repository: patilshraddhaa/github-profile
           path: .profile-source
           persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Refresh metrics
-        run: python .profile-source/scripts/refresh_metrics.py
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
       - name: Copy profile files
         run: |
           cp .profile-source/README.md README.md
@@ -44,6 +37,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/starry-night.png
           if ! git diff --cached --quiet; then
-            git commit -m "Sync profile and GitHub metrics"
+            git commit -m "Sync profile from source"
             git push
           fi

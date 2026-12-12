@@ -8,16 +8,6 @@ Trained in architecture. Now studying **MS Information Studies at UT Austin**. C
 
 [Portfolio](https://www.shraddhapatil.me/) · [LinkedIn](https://www.linkedin.com/in/shraddhapatil21/) · [Writing](https://medium.com/@patilshraddhaa21) · [Email](mailto:shraddhapatil@utexas.edu)
 
-### By the numbers
-
-<!-- metrics:start -->
-| Contributions | Commits | Pull requests |
-| :---: | :---: | :---: |
-| **325** | **32** | **0** |
-
-<sub>2026 · Updated Dec 12, 2026 UTC · Counts reported by GitHub; private work may be excluded.</sub>
-<!-- metrics:end -->
-
 ---
 
 **Projects & activity ↓**
