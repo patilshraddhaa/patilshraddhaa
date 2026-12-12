@@ -13,12 +13,13 @@ Trained in architecture. Now studying **MS Information Studies at UT Austin**. C
 <!-- metrics:start -->
 | Contributions | Commits | Pull requests |
 | :---: | :---: | :---: |
-| **321** | **29** | **0** |
+| **325** | **32** | **0** |
 
 <sub>2026 · Updated Dec 12, 2026 UTC · Counts reported by GitHub; private work may be excluded.</sub>
 <!-- metrics:end -->
 
 ---
 
-**Projects & activity ↓**  
+**Projects & activity ↓**
+
 Explore my pinned projects and what I've been building below.
